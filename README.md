@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/KmgGqDyb)
 # FIT4110_lab03_postman_mock_testing
 
 **Học phần:** FIT4110 – Dịch vụ kết nối và Công nghệ nền tảng  
@@ -545,7 +546,7 @@ jobs:
         run: nohup npm run mock:iot > prism.log 2>&1 &
 
       - name: Wait for mock server
-        run: npx wait-on http://localhost:4010/health --timeout 30000
+        run: npx wait-on http-get://localhost:4010/health --timeout 30000
 
       - name: Run Newman on mock environment
         run: npm run test:mock
